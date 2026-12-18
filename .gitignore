@@ -1,0 +1,25 @@
+# dependencies
+/node_modules
+
+# Next.js build output
+/.next/
+/out/
+
+# secrets: your Guardian API key lives here
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# misc
+*.tsbuildinfo
+next-env.d.ts
