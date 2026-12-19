@@ -4,7 +4,7 @@ Type any date and watch Earth rewind. A cel-shaded 3D globe shows what the world
 
 **Live site:** dayyouwereborn1.vercel.app
 
-![Screenshot](docs/screenshot.png)
+![Screenshot](screenshot.png)
 
 ## Features
 
